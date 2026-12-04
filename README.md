@@ -18,6 +18,9 @@ Connection with Selve actuators, sensors and senders through USB-Gateway
 This project is not affiliated with Selve. It is a personal project.
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) The used serial port is reported to js-controller 8, which warns when a serial port is used twice
+
 ### 0.7.0 (2024-12-15)
 * Updated dependencies
 * General maintenance
